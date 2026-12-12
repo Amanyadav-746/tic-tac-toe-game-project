@@ -42,7 +42,7 @@ def make_list_of_free_fields(board):
 
 def victory_for(board,sgn):
 	if sgn == "X":	# are we looking for X?
-		who = 'me'	# yes - it's computer's side
+		who = 'me'	
 	elif sgn == "O": # ... or for O?
 		who = 'you'	# yes - it's our side
 	else:
@@ -55,7 +55,7 @@ def victory_for(board,sgn):
 			return who
 		if board[rc][rc] != sgn: # check 1st diagonal
 			cross1 = False
-		if board[2 - rc][2 - rc] != sgn: # check 2nd diagonal
+		if board[2 - rc][2 - rc] != sgn: 
 			cross2 = False
 	if cross1 or cross2:
 		return who
